@@ -1,0 +1,9 @@
+{
+  "name": "monorepo-pjl",
+  "private":true,
+  "scripts": {
+    "hello":"echo Hello World"
+  },
+  "devDependencies": {
+  }
+}
