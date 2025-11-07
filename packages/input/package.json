@@ -5,13 +5,13 @@
   "keywords": ["vue", "ui", "component library"],
   "author": "OpenX",
   "license": "MIT",
-  "homepage": "https://github.com/Mary-pjl/monorepo-pjl/README.md",
+  "homepage": "https://github.com/tclxjiali-peng/monorepo-pjl/README.md",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gkn1234/openx-ui.git"
+    "url": ""
   },
   "bugs": { 
-    "url" : "https://github.com/gkn1234/openx-ui/issues"
+    "url" : ""
   },
 
   "scripts": {

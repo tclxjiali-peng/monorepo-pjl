@@ -1,9 +1,25 @@
 {
   "name": "monorepo-pjl",
-  "private":true,
+  "private": true,
   "scripts": {
-    "hello":"echo Hello World"
+    "clean:type": "rimraf ./dist",
+    "type:node": "tsc -p tsconfig.node.json --noEmit --composite false",
+    "build:ui": "pnpm run type:src && pnpm --filter ./packages/** run build",
+    "demo": "pnpm --filter @monorepo-pjl/demo run dev",
+    "type:src": "pnpm run clean:type && vue-tsc -p tsconfig.src.json --composite false --declaration --emitDeclarationOnly",
+    "build:types": "tsc -p tsconfig.src.json"
   },
   "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "rimraf": "^6.1.0",
+    "sass": "^1.93.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.1",
+    "vue-tsc": "^3.1.3"
+  },
+  "dependencies": {
+    "vue": "^3.5.23"
   }
 }

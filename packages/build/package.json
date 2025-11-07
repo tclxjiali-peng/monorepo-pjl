@@ -1,0 +1,57 @@
+{
+  "name": "@monorepo-pjl/build",
+  "version": "0.0.0",
+  "description": "",
+  "keywords": [
+    "vue",
+    "ui",
+    "component library"
+  ],
+  "author": "OpenX",
+  "license": "MIT",
+  "homepage": "https://github.com/tclxjiali-peng/monorepo-pjl/README.md",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "scripts": {
+    "build": "vite build",
+    "test": "echo test"
+  },
+  "main": "./dist/monorepo-pjl-build.umd.js",
+  "module": "./dist/monorepo-pjl-build.mjs",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/monorepo-pjl-build.umd.js",
+      "import": "./dist/monorepo-pjl-build.mjs",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "vite": ">=3.0.0",
+    "vue": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@rollup/plugin-replace": "^6.0.3",
+    "@types/lodash": "^4.17.20",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "lodash": "^4.17.21",
+    "rollup-plugin-visualizer": "^6.0.5",
+    "type-fest": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite-plugin-inspect": "^11.3.3"
+  }
+}
