@@ -12,10 +12,10 @@
   "homepage": "https://github.com/tclxjiali-peng/monorepo-pjl/README.md",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/tclxjiali-peng/monorepo-pjl.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/tclxjiali-peng/monorepo-pjl/issues"
   },
   "scripts": {
     "build": "vite build",
@@ -29,7 +29,8 @@
       "require": "./dist/monorepo-pjl-button.umd.js",
       "import": "./dist/monorepo-pjl-button.mjs",
       "types": "./dist/src/index.d.ts"
-    }
+    },
+    "./dist/button.css": "./dist/src/button.css"
   },
   "files": [
     "dist",

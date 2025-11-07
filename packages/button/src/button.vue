@@ -13,7 +13,7 @@ function clickHandler() {
 </script>
 
 <template>
-  <button class="openx-button" @click="clickHandler">
+  <button class="openx-button text-blue-500 ml-2px cursor-pointer" @click="clickHandler">
     <slot></slot>
   </button>
 </template>

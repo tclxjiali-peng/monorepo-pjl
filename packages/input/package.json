@@ -2,31 +2,33 @@
   "name": "@monorepo-pjl/input",
   "version": "0.0.0",
   "description": "",
-  "keywords": ["vue", "ui", "component library"],
+  "keywords": [
+    "vue",
+    "ui",
+    "component library"
+  ],
   "author": "OpenX",
   "license": "MIT",
   "homepage": "https://github.com/tclxjiali-peng/monorepo-pjl/README.md",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/tclxjiali-peng/monorepo-pjl.git"
   },
-  "bugs": { 
-    "url" : ""
+  "bugs": {
+    "url": "https://github.com/tclxjiali-peng/monorepo-pjl/issues"
   },
-
   "scripts": {
-    "build": "echo build",
+    "build": "vite build",
     "test": "echo test"
   },
-
-  "main": "",
-  "module": "",
-  "types": "",
+  "main": "./dist/monorepo-pjl-input.umd.js",
+  "module": "./dist/monorepo-pjl-input.mjs",
+  "types": "./dist/src/index.d.ts",
   "exports": {
     ".": {
-      "require": "",
-      "module": "",
-      "types": ""
+      "require": "./dist/monorepo-pjl-input.umd.js",
+      "import": "./dist/monorepo-pjl-input.mjs",
+      "types": "./dist/src/index.d.ts"
     }
   },
   "files": [

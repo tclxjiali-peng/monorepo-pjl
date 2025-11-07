@@ -1,0 +1,7 @@
+// .vscode/extensions.json
+{
+  "recommendations": [
+    // ...
+   "antfu.unocss",
+  ]
+}

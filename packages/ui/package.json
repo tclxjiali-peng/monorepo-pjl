@@ -42,7 +42,8 @@
     "vue": ">=3.0.0"
   },
   "dependencies": {
-    "@monorepo-pjl/button": "workspace:^"
+    "@monorepo-pjl/button": "workspace:^",
+    "@monorepo-pjl/input": "workspace:^"
   },
   "devDependencies": {}
 }

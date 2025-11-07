@@ -14,7 +14,7 @@
       }
       return (_ctx, _cache) => {
         return vue.openBlock(), vue.createElementBlock("button", {
-          class: "openx-button",
+          class: "openx-button text-blue-500 ml-2px cursor-pointer",
           onClick: clickHandler
         }, [
           vue.renderSlot(_ctx.$slots, "default")
